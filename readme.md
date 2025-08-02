@@ -13,9 +13,7 @@ Results are saved in a `result.csv`.
 - `python3.11 -m venv venv` (version 3.11 needs to be used since PyTorch doesnt support newer versions)
 - `source venv/bin/activate`
 - `pip install -r requirements.txt`
-- `python -m playwright install --with-deps chromium`
 - `huggingface-cli login` (paste token)
-- `python -m pip install --upgrade torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu`
 - run app with: `python main.py`
 
 # Assignment 2
