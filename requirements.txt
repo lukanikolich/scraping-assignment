@@ -1,0 +1,6 @@
+beautifulsoup4==4.13.4
+playwright==1.54.0
+playwright-stealth==2.0.0
+transformers==4.54.1
+torch==2.2.2
+numpy==1.26.4

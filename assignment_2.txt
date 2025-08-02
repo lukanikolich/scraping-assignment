@@ -1,0 +1,30 @@
+Iz kje lahko dobimo podatke o strankah?
+- podstrani o strankah 
+- omenjeni primeri uporabe na blogu podjetja
+- logotipi na landing page
+
+
+1. Poglej sitemap.xml in poskušaj najti podstrani s strankami (/customers, /partners, /success-stories):
+https://www.amplemarket.com/customers/5th-line
+https://www.amplemarket.com/customers/agilyx
+https://www.rippling.com/customers/decimal
+https://www.rippling.com/customers/double-good
+
+Odpri podstran in z LLM ovrednoti ali je ta podstran zares opis stranke ali ne.
+
+
+2. Preglej sitemap.xml in poskušaj najti blog podstrani:
+https://amplitude.com/blog/correcto-boosted-activation
+https://amplitude.com/blog/how-foreflight-cleared-data-clutter
+
+Odpri podstrani in z LLM ovrednoti ali je ta podstran primer uporabe stranke.
+
+
+3. Iz landiing page izlušči img in svg ter elemente, ki z aributi nakazujejo na logotip podjetja:
+<img loading="lazy" src="https://rippling.imgix.net/images/Taskrabbit-logo-2022.svg">
+<div class="LogoCarousel_slide__NUajF"><img src="https://cdn.sanity.io/images/l5rq9j6r/production/8d7840020f1b69763b2a0753a77a80538859c6dc-500x172.svg"></div>
+
+Ime podjetja poskušaj dobi iz atributov elementa: Taskrabbit-logo-2022.svg. Če se ne da razbrati iz tega, uporabi OCR model, ki razbere tekst iz slike.
+
+
+
